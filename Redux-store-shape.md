@@ -1,0 +1,1 @@
+spots are associated with the spots object, the selected spot is associated with the spot object, and reviews with the reviews object which all come from the current state.
