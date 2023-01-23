@@ -1,1 +1,37 @@
-spots are associated with the spots object, the selected spot is associated with the spot object, and reviews with the reviews object which all come from the current state.
+store = {
+  session: {},
+  Spots: {
+    [spotId]: {
+      spotData,
+    },
+  },
+  Spot: {
+    spotData,
+    SpotImages: [imagesData],
+    Owner: {
+      ownerData,
+    },
+  },
+  Reviews: {
+    [reviewId]: {
+      reviewData,
+      User: {
+        userData,
+      },
+      ReviewImages: [imagesData],
+    },
+    optionalOrderedList: [],
+  },
+  userReviews: {
+    [reviewId]: {
+      reviewData,
+      User: {
+        userData,
+      },
+      Spot: {
+        spotData,
+      },
+      ReviewImages: [imagesData],
+    },
+  },
+};
